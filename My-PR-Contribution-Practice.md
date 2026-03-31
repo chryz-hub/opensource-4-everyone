@@ -114,4 +114,5 @@ By these data provided, connections can be made!
 - [Uzoma Rita](https://github.com/i-am-rita)
   Bio: Frontend Developer
 
+- [Qirui Xu](https://github.com/qiruixu666-source) Bio: Learning Git and open-source contribution
 
