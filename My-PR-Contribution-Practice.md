@@ -72,6 +72,9 @@ By these data provided, connections can be made!
 
 - [Kesavan](https://github.com/kesavan-hex)
 
+- [Leo Benevides](https://github.com/leobenevidesgb)
+  Bio: Cloud Infrastructure, DevOps & Automation | Terraform & Vault Certified | Infrastructure as Code
+
 - [Mrinaal Arora](https://github.com/aroramrinaal)
   Bio: Computer Science Undergrad and Open Source Contributor.
 
